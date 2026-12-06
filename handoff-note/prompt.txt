@@ -1,0 +1,1 @@
+Write a short handoff note to handoff.md: the goal, what's done, what's next, and each decision with its reason.

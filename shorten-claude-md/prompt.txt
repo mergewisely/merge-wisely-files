@@ -1,0 +1,1 @@
+Shorten my CLAUDE.md to under 200 lines. Keep the commands and the rules you can't work out from the code. Move long how-tos into skills. Show me the cuts first.

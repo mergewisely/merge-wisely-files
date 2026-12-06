@@ -1,0 +1,2 @@
+- Before opening a pull request, run the fresh-eyes reviewer. Fix each Important finding or answer it in one line. After 3 rounds, stop and ask me.
+- Put the reviewer's "a person should read" line at the top of the pull request. Never approve your own pull request.
