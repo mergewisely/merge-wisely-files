@@ -6,9 +6,10 @@ Each folder belongs to one video. It holds either a file to copy or the steps fr
 
 | Video | Folder | What you get | Date |
 |---|---|---|---|
+| [Claude Code costs 10x more after a break. Do this instead.](https://www.youtube.com/watch?v=iG-77jdfPws) | [handoff-note](handoff-note) | file | coming 2026-12-14 |
 | [Your CLAUDE.md is eating your Claude Code limit](https://www.youtube.com/watch?v=QZ8L3uzMDJg) | [shorten-claude-md](shorten-claude-md) | file | coming 2026-12-11 |
-| [Claude Code costs 10x more after a break. Do this instead.](https://www.youtube.com/watch?v=iG-77jdfPws) | [handoff-note](handoff-note) | file | coming 2026-12-09 |
-| [Claude Code now forgets sooner. Here's the fix.](https://www.youtube.com/watch?v=uurib_JEi0k) | [compact-instructions](compact-instructions) | file | coming 2026-12-07 |
+| [Claude Code /code-review now reads REVIEW.md: set it up in 5 minutes](https://www.youtube.com/watch?v=Ez-xwES7zP8) | [review-md](review-md) | file | coming 2026-12-09 |
+| [Claude Code now forgets sooner. Here's the fix.](https://www.youtube.com/watch?v=uurib_JEi0k) | [compact-instructions](compact-instructions) | file | 2026-12-07 |
 | [Claude reviewed its own code and missed the bug](https://www.youtube.com/watch?v=3cTujaALPfI) | [fresh-eyes-reviewer](fresh-eyes-reviewer) | file | 2026-12-05 |
 | [Don't read the whole AI diff. Check its decisions first.](https://www.youtube.com/watch?v=lfrV04LyCfE) | [decisions-first](decisions-first) | file | 2026-12-05 |
 | [Anthropic's engineers barely write code. Here's what they do instead.](https://www.youtube.com/watch?v=oTg8v3ZMuz4) | [verify-skill](verify-skill) | file | 2026-12-04 |
