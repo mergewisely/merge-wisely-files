@@ -6,6 +6,7 @@ Each folder belongs to one video. It holds either a file to copy or the steps fr
 
 | Video | Folder | What you get | Date |
 |---|---|---|---|
+| [Claude Code /rewind: undo Claude's edits in two keys](https://www.youtube.com/watch?v=6tKnI5Xn358) | [rewind](rewind) | file | coming 2026-12-18 |
 | [Claude Code hooks, explained: format every edit and lock your .env](https://www.youtube.com/watch?v=iF3Jx1y8IMU) | [hooks](hooks) | files | coming 2026-12-16 |
 | [Claude Code costs 10x more after a break. Do this instead.](https://www.youtube.com/watch?v=iG-77jdfPws) | [handoff-note](handoff-note) | file | coming 2026-12-14 |
 | [Your CLAUDE.md is eating your Claude Code limit](https://www.youtube.com/watch?v=QZ8L3uzMDJg) | [shorten-claude-md](shorten-claude-md) | file | 2026-12-11 |
