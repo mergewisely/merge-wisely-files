@@ -8,7 +8,7 @@ Each folder belongs to one video. It holds either a file to copy or the steps fr
 |---|---|---|---|
 | [Claude Code /rewind: undo Claude's edits in two keys](https://www.youtube.com/watch?v=6tKnI5Xn358) | [rewind](rewind) | file | coming 2026-12-18 |
 | [Claude Code hooks, explained: format every edit and lock your .env](https://www.youtube.com/watch?v=iF3Jx1y8IMU) | [hooks](hooks) | files | coming 2026-12-16 |
-| [Claude Code costs 10x more after a break. Do this instead.](https://www.youtube.com/watch?v=iG-77jdfPws) | [handoff-note](handoff-note) | file | coming 2026-12-14 |
+| [Claude Code costs 10x more after a break. Do this instead.](https://www.youtube.com/watch?v=iG-77jdfPws) | [handoff-note](handoff-note) | file | 2026-12-14 |
 | [Your CLAUDE.md is eating your Claude Code limit](https://www.youtube.com/watch?v=QZ8L3uzMDJg) | [shorten-claude-md](shorten-claude-md) | file | 2026-12-11 |
 | [Claude Code /code-review now reads REVIEW.md: set it up in 5 minutes](https://www.youtube.com/watch?v=Ez-xwES7zP8) | [review-md](review-md) | file | 2026-12-09 |
 | [Claude Code now forgets sooner. Here's the fix.](https://www.youtube.com/watch?v=uurib_JEi0k) | [compact-instructions](compact-instructions) | file | 2026-12-07 |
