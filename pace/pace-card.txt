@@ -1,0 +1,6 @@
+Before:  pick 1-2 threads. Set the block length (e.g. 90 min).
+         Cut each task so its result can be reviewed in ~30 min.
+During:  don't watch the agent work. Let it finish; review in batches.
+         Review getting sloppy? Cut scope first, then threads.
+After:   ask the agent for a 5-line handoff: what changed, what to check, what's open.
+         Close the laptop. The agents can wait; they always do.
