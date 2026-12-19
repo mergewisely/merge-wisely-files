@@ -6,6 +6,7 @@ Each folder belongs to one video. It holds either a file to copy or the steps fr
 
 | Video | Folder | What you get | Date |
 |---|---|---|---|
+| [One Claude Code that knows all your projects: the setup to copy](https://www.youtube.com/watch?v=wlhfHClG1Z0) | [all-projects](all-projects) | file | coming 2026-12-21 |
 | [Is Claude Code making you a worse coder? AI is just the next abstraction](https://www.youtube.com/watch?v=ii0F4xbZ0aU) | [keep-skills](keep-skills) | file | 2026-12-18 |
 | [AI agents do the coding. So why are we more burned out?](https://www.youtube.com/watch?v=GvGsiODVBLI) | [pace](pace) | file | 2026-12-16 |
 | [Claude Code costs 10x more after a break. Do this instead.](https://www.youtube.com/watch?v=iG-77jdfPws) | [handoff-note](handoff-note) | file | 2026-12-14 |
