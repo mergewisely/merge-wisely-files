@@ -1,0 +1,1 @@
+How could you test this app yourself, from start to finish? Set it up, try it, and save it as a skill called verify.

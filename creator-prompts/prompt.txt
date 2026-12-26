@@ -1,0 +1,4 @@
+[The whole job in one or two sentences, the way you'd tell a coworker.]
+Use [where the facts are: CI, the logs, the bug reports] to find what needs fixing.
+Before you tell me it's done, check it yourself: [open the app and click through it, run the tests]. Show me what you checked.
+Be exhaustive. Ask me only about decisions that are mine: [money, user data, how it should look].

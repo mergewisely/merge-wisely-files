@@ -1,0 +1,4 @@
+Goal: [what is wrong or missing, and what should be different]. [What must stay the same.]
+Check: Measure or test it before you change anything, and again after. Show me both results.
+Stop: Fix the biggest cause, then stop. List anything else you notice and leave it alone.
+Before you start, tell me your plan in two sentences and wait for my yes.
