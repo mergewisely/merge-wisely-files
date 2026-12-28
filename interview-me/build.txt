@@ -1,0 +1,2 @@
+Build what's in SPEC.md. If something is unclear, ask me, don't guess.
+When you're done, show me the result of each check in the spec.

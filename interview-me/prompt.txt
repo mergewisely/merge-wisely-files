@@ -1,0 +1,8 @@
+I want to [what you want], but I haven't thought it all through yet.
+Interview me before you write any code.
+- Read the code first. Don't ask what you can find there.
+- Ask one question at a time. Give me the options, and tell me which one you'd pick and why.
+- Ask who uses it, what can go wrong, what must stay the same, and what to leave out.
+- Decide small details yourself and write down what you chose.
+When you could write the spec, write it to SPEC.md: goal, decisions, left out, how we check it.
+Then stop. Don't build it yet.
