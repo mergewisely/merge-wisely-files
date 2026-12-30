@@ -1,0 +1,10 @@
+Go through every rule and preference you have saved about me and this project
+(your memory notes, and CLAUDE.md). Don't change anything yet.
+Show me a table, one row per rule:
+- the rule, in one short sentence
+- where it came from: my words if you have them, or your own conclusion
+- did I say it as a rule, or in passing about one task?
+- does it still hold, or does a newer note or the code say something else?
+- your suggestion: keep, reword or delete
+Put the rules that contradict each other first.
+Then stop and wait. Change only what I say yes to.
