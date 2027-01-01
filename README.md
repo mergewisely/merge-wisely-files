@@ -6,6 +6,7 @@ Each folder belongs to one video. It holds either a file to copy or the steps fr
 
 | Video | Folder | What you get | Date |
 |---|---|---|---|
+| [How to leave Claude Code working for hours, and come back to finished work](https://www.youtube.com/watch?v=AaDGXvEZRv4) | [leave-it-running](leave-it-running) | file | 2027-01-01 |
 | [Claude Code makes its own rules about you. Here's how to clean them out](https://www.youtube.com/watch?v=FxrbKRuEcsM) | [rule-cleanup](rule-cleanup) | file | 2026-12-30 |
 | [Claude Code's creator stopped writing code. Start with this prompt instead.](https://www.youtube.com/watch?v=Tt1_jCcpYBg) | [interview-me](interview-me) | file | 2026-12-28 |
 | [How Boris Cherny actually prompts Claude Code](https://www.youtube.com/watch?v=v22V6U3agR8) | [creator-prompts](creator-prompts) | file | 2026-12-26 |

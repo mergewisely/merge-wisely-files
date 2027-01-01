@@ -1,0 +1,1 @@
+/goal [your test, for example: every page loads in under 2 seconds in the speed test], or stop after 30 turns

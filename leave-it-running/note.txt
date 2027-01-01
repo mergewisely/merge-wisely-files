@@ -1,0 +1,10 @@
+I'm leaving for a few hours, so I can't answer questions.
+The job: [what should be different when I'm back]
+It's done when: [a number, a test or a screenshot]. Show me the result each time you check it.
+Don't touch: [files or data]
+- If something is unclear, take the safer option, write what you did and why in
+  implementation-notes.md, and carry on.
+- If a step needs my yes (delete, push, send, pay), don't do it. Put it on a list
+  and go on with the rest.
+When you finish, tell me what you ran to check it, what you didn't check, and which
+change is hardest to undo.
